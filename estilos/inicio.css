@@ -1,0 +1,221 @@
+:root {
+    --cor-principal: #b22222;
+    --cor-secundaria: #1c1c1c;
+    --cor-clara: #ffffff;
+    --fonte-titulos: 'Roboto';
+    --fonte-textos: 'Open Sans';
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: var(--fonte-textos);
+    color: var(--cor-clara);
+    background-color: var(--cor-secundaria);
+    line-height: 1.5;
+}
+.pagina-inicio {
+    background-color: #000000;
+}
+.rodape-inicio {
+    background-color: var(--cor-principal);
+    padding: 20px;
+    box-sizing: border-box;
+
+}
+.rodape-inicio p:first-child {
+    color: var(--cor-clara);
+    font-size: 25px;
+    font-weight: bold;
+    margin: 0;
+    text-shadow: 2px 2px 3px #1c1c1c;
+}
+
+.rodape-inicio a {
+    display: inline-flex;
+    align-items: center;
+    margin: 0 4px;
+    vertical-align: middle;
+    transition: transform 0.2s ease;
+}
+.rodape-inicio a img {
+    width: 35px
+}
+
+.rodape-inicio div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: nowrap;
+    width: 100%;
+    box-sizing: border-box;
+}
+#referencias a {
+    padding-top: 0.85rem;
+    text-decoration: none;
+    color: var(--cor-clara);
+    font-weight: bold;
+}
+
+@media(min-width: 600px) {
+    .cabecalho-inicio {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        padding: 0;
+        display: block;
+        box-sizing: border-box;
+    }
+    
+    .hero-inicio {
+        position: relative;
+        height: 87.8vh;
+        width: 100%;
+    
+    }
+    .cabecalho-inicio img {
+        width: 100%;
+    }
+
+    .nav-inicio {
+        position: absolute;
+        bottom: 60px;
+        left: 0;
+        display: flex;
+        justify-content: center;
+        align-items: stretch;
+        gap: 50px;
+        width: 100%;
+        padding: 0 20px;
+        box-sizing: border-box;
+        margin: 0;
+        z-index: 3;
+    }
+
+    .nav-inicio a {
+        position: relative;
+        display: block;
+        flex: 1 1 0;
+        max-width: 380px;
+        overflow: hidden;
+        text-decoration: none;
+        isolation: isolate;
+        border-radius: 16px;
+        transition: transform 0.2s ease;
+    }
+
+    .nav-inicio a img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        display: block;
+    }
+
+    .nav-inicio a::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-color: rgba(0, 0, 0, 0.25);
+        z-index: 1;
+    }
+
+    .nav-inicio a span {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        color: white;
+        font-size: 32px;
+        font-weight: bold;
+        text-align: center;
+        text-shadow: 2px 2px 5px black;
+        z-index: 2;
+        white-space: nowrap;
+    }
+
+    .nav-inicio a:hover {
+        transform: scale(.9, 1.2);
+    }
+
+
+    .rodape-inicio a:hover {
+        transform: scale(1.8);
+    }
+
+    .rodape-inicio div p {
+        margin: 0;
+        color: red;
+        font-weight: bold;
+    }
+    
+}
+
+@media (max-width: 599px) {
+    .pagina-inicio {
+        min-height: 100dvh;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+    }
+    .hero-inicio {
+        height: auto;
+        position: relative;
+        flex: 1;
+        min-height: 0;
+    }
+    .cabecalho-inicio {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+    }
+    .cabecalho-inicio img {
+        width: 100%;
+        height: 100%;
+        display: block;
+        object-fit: cover;
+    }
+    .nav-inicio {
+        position: absolute;
+        top: 25%;
+        left: 0;
+        width: 100%;
+        margin: auto 0;
+        height: auto;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        gap: 30px;
+        border-radius: 12px;
+    }
+    .nav-inicio a {
+        display: block;
+        width: 70%;
+        position: relative;
+    }
+    .nav-inicio a span {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        color: var(--cor-clara);
+        font-size: 24px;
+        font-weight: bold;
+        text-align: center;
+        z-index: 2;
+        white-space: nowrap;
+
+    }
+    .nav-inicio a img {
+        display: block;
+        width: 100%;
+        height: 17dvh;
+        max-height: 500px;
+        min-height: 65px;
+        object-fit: cover;
+    }
+}

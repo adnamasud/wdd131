@@ -43,3 +43,12 @@ produtos.forEach((produto) => {
 
     campoProduto.appendChild(opcao);
 });
+
+const formulario = document.querySelector('.f1');
+
+formulario.addEventListener('submit', () => {
+    let contador = localStorage.getItem('contador-avaliacoes');
+    contador++;
+    localStorage.setItem('contador-avaliacoes', contador);
+});
+

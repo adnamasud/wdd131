@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliação de Produtos</title>
+    <meta name="description"
+        content="Oishii Sushi: Faça seu pedido, temos deliciosas opções da culinaria japonesa disponiveis para você.">
+    <meta name="author" content="Amanda de Souza Silva">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos/formulario-avaliacao.css">
+    <script src="scripts/formulario-avaliacao.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div>
+            <img src="imagens/logo-oishii-sushi.webp" alt="Oishii Sushi logo">
+            <h1>Avalie Pedidos</h1>
+        </div>
+        <nav>
+            <a href="oishii-sushi.html">Início</a>
+            <a href="catalogo.html">Produtos</a>
+            <a href="formulario-avaliacao.html">Avaliação</a>
+        </nav>
+    </header>
+
+    <main>
+        <form method="get" action="agradecimento.html" class="f1">
+            <label for="produto">Escolha um produto</label>
+            <select name="produto" id="produto" required>
+                <option value="" disabled selected>Selecione um Produto...</option>
+            </select>
+            <fieldset class="classificacao">
+                <legend>Classificação Geral</legend>
+                <div>
+                    <input type="radio" id="estrela1" name="avaliacao" value="1" required>
+                    <label for="estrela1">⭐</label>
+                </div>
+                <div>
+                    <input type="radio" id="estrela2" name="avaliacao" value="2" required>
+                    <label for="estrela2">⭐⭐</label>
+                </div>
+                <div>
+                    <input type="radio" id="estrela3" name="avaliacao" value="3" required>
+                    <label for="estrela3">⭐⭐⭐</label>
+                </div>
+                <div>
+                    <input type="radio" id="estrela4" name="avaliacao" value="4" required>
+                    <label for="estrela4">⭐⭐⭐⭐</label>
+                </div>
+                <div>
+                    <input type="radio" id="estrela5" name="avaliacao" value="5" required>
+                    <label for="estrela5">⭐⭐⭐⭐⭐</label>
+                </div>
+            </fieldset>
+            <label for="data-instalacao">Data da Instalação</label>
+            <input type="date" id="data-instalacao" name="data-instalacao" required>
+            <fieldset class="recursos">
+                <legend>Marque todas as opções aplicaveis para seu pedido:</legend>
+                <div>
+                    <input type="checkbox" id="facilidade" name="recursos" value="facilidade">
+                    <label for="facilidade">Sabor do seu agrado.</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="temperatura" name="recursos" value="temperatura">
+                    <label for="temperatura">Temperatura correta.</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="tamanho" name="recursos" value="tamanho">
+                    <label for="tamanho">Tamanho das peças.</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="aparencia" name="recursos" value="aparencia">
+                    <label for="aparencia">Aparência do produto.</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="custo-beneficio" name="recursos" value="custo-beneficio">
+                    <label for="custo-beneficio">Custo-benefício</label>
+                </div>
+            </fieldset>
+
+            <label for="avaliacao-escrita">Avaliação Escrita</label>
+            <textarea name="avaliacao-escrita" id="avaliacao-escrita"></textarea>
+
+            <label for="nome-usuario">Nome de Usuário</label>
+            <input type="text" id="nome-usuario" name="nome-usuario">
+
+            <input type="submit" value="Enviar Avaliação">
+
+        </form>
+    </main>
+
+    <footer class="rodape-inicio">
+        <div>
+            <p>Oishii Sushi</p>
+            <a href="https://www.instagram.com/dupladoceeventos?mdxt=a2l1b3JxNXZtYmt3">
+                <img src="imagens/logo-instagram.webp" alt="instagram" loading="lazy">
+            </a>
+            <a href="https://www.facebook.com">
+                <img src="imagens/logo-facebook.webp" alt="facebook" loading="lazy">
+            </a>
+
+            <a href="https://www.google.com/maps?q=-5.354744682199014,-49.08391514351704" target="_blank">
+                <img src="imagens/localização.png" alt="Nossa localização" loading="lazy">
+            </a>
+        </div>
+        <div id="referencias">
+            <a href="referencias.html">Referências</a>
+        </div>
+    </footer>
+</body>
+
+</html>
