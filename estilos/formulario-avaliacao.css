@@ -197,13 +197,13 @@ footer p:first-child {
     text-shadow: 2px 2px 3px #1c1c1c;
 }
 
-@media(min-width: 600px) {
+@media(min-width: 640px) {
     nav {
         gap: 15rem;
     }
 }
 
-@media(max-width: 599px) {
+@media(max-width: 639px) {
     nav {
         display: flex;
         flex-direction: row;

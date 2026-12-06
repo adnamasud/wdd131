@@ -60,7 +60,7 @@ body {
     font-weight: bold;
 }
 
-@media(min-width: 600px) {
+@media(min-width: 640px) {
     .cabecalho-inicio {
         position: absolute;
         inset: 0;
@@ -154,7 +154,7 @@ body {
     
 }
 
-@media (max-width: 599px) {
+@media (max-width: 639px) {
     .pagina-inicio {
         min-height: 100dvh;
         display: flex;
