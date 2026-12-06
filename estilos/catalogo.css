@@ -104,9 +104,9 @@ h1, h2, h3, h4, h5, h6 {
 }
 .produto img {
     width: 100%;
-    aspect-ratio: 5 / 3;
     object-fit: cover;
     border-radius: 2px;
+    aspect-ratio: 5 / 3;
 }
 .produto h4 {
     font-size: 16px;
@@ -155,13 +155,14 @@ h1, h2, h3, h4, h5, h6 {
     white-space: nowrap;
 }
 .diminuir, .aumentar {
-    width: 32px;
-    height: 32px;
+    width: 28px;
+    height: 28px;
     font-weight: bold;
     border-radius: 6px;
     background-color: var(--cor-principal);
     color: var(--cor-clara);
     cursor: pointer;
+    margin: 0;
 }
 .descricao-produto summary {
     cursor: pointer;
@@ -177,7 +178,7 @@ footer a:hover {
     border-radius: 4px;
 }
 .add-carrinho {
-    width: 90%;
+    width: 80%;
     margin: auto;
     height: 40px;
     background-color: var(--cor-principal);
@@ -214,6 +215,7 @@ footer a {
 }
 footer a img {
     width: 30px;
+    height: 30px;
 }
 footer p:first-child {
     color: var(--cor-clara);
@@ -236,6 +238,9 @@ footer p:first-child {
     }
     #produtos {
         padding-top: 24px;
+    }
+    .produto img {
+        height: auto;
     }
 }
 
@@ -260,9 +265,14 @@ footer p:first-child {
     }
     .produto {
         flex-basis: 48%;
+        height: auto;
+        width: 100%;
     }
     #produtos {
         padding-top: 26px;
         padding-bottom: 0;
     } 
+        .produto img {
+            height: auto;
+        }
 }
